@@ -7,7 +7,7 @@ Press 'Resume' exit the pause menu while remaining in the lab scene.
 Press 'Save' to save the current progress of the lab's creation to be loaded later.
 
 # Help
-Press 'help' to open the help menu.
+Press 'help' to open the help menu: [Help Menu](https://github.com/reberaidan/VRLab/wiki/Help-Menu/)
 
 # Main Menu
 Press 'Main Menu' to exit the lab scene and return to the Main Menu scene.

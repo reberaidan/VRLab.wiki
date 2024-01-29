@@ -1,0 +1,1 @@
+The Pause Menu can be summoned at any point while in the Lab scene by pressing the 'A' button on the VR controller.

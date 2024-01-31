@@ -3,17 +3,14 @@ The Pause Menu can be summoned at any point while in the lab scene by pressing t
 # Resume
 Press 'Resume' exit the pause menu while remaining in the lab scene.
 
-![Screenshot 2024-01-28 203307](https://github.com/reberaidan/VRLab/assets/39888296/806b2b11-b6bc-427d-bc18-22b1f98ce620)
-
-# Save
-Press 'Save' to save the current progress of the lab's creation to be loaded later.
+![Screenshot 2024-01-31 145818](https://github.com/reberaidan/VRLab/assets/39888296/a57584de-74d2-4712-be4d-139e9f6241af)
 
 # Help
 Press 'help' to open the help menu: [Help Menu](https://github.com/reberaidan/VRLab/wiki/Help-Menu/)
 
-![Screenshot 2024-01-28 203319](https://github.com/reberaidan/VRLab/assets/39888296/b0851b35-87f2-432a-a2ff-13f172176a47)
+![Screenshot 2024-01-31 145837](https://github.com/reberaidan/VRLab/assets/39888296/d20c4f2a-c0ce-414c-8f9e-4dc08ac03e97)
 
 # Main Menu
 Press 'Main Menu' to exit the lab scene and return to the Main Menu scene.
 
-![Screenshot 2024-01-28 203328](https://github.com/reberaidan/VRLab/assets/39888296/bbf0e99f-2076-4b6a-afb8-953383d0283c)
+![Screenshot 2024-01-31 145849](https://github.com/reberaidan/VRLab/assets/39888296/3ad17a8a-1c3b-403d-9633-760cc13156a2)

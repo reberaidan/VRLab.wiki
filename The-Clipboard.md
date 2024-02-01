@@ -1,0 +1,1 @@
+The Clipboard is a student's most important tool. The instructions for how to execute each experiment are located on your Clipboard.

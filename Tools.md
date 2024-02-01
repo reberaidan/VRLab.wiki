@@ -1,8 +1,11 @@
 Every scientist needs their tools! Listed below are the tools you can interact with within the game. 
+
 **To be implemented**: To see the descriptions of these objects in game, simply gaze at them for x seconds
 
 # Clipboard
 The Clipboard is a student's most important tool. The instructions for how to execute each experiment are located on your Clipboard. 
+
+**To be implemented**: Did your clipboard get out of reach? Don't worry, just check the desk. The clipboard will respawn there when it goes out of play.
 
 ![clipboard](https://github.com/reberaidan/VRLab/assets/80844225/3c778e07-03d1-4a4b-9d14-de475e43d7a6)
 

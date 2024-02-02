@@ -18,4 +18,5 @@ The clipboard was gathered from the Unity Asset store and was created by cookiep
 
 # Gaze Interaction
 **To be implemented**
-Research regarding displaying item descriptions within the game will be implemented through the gaze feature. (
+
+Research regarding displaying item descriptions within the game will be implemented through the gaze feature (See Gaze). Main source of information is gathered from [tomazsaraiva](https://github.com/tomazsaraiva/unity-gaze-interaction/releases/tag/v1.0.1).

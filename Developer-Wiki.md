@@ -15,3 +15,7 @@ The clipboard was gathered from the Unity Asset store and was created by cookiep
 # Pause Menu
 
 # Lab
+
+# Gaze Interaction
+**To be implemented**
+Research regarding displaying item descriptions within the game will be implemented through the gaze feature. (

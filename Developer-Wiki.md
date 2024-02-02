@@ -7,4 +7,8 @@ This asset provided the project with the majority of the glassware, as well as p
 ## [XR Interaction Toolkit](https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@2.5/manual/index.html)
 The XR Interaction Toolkit provided the project with the basis of VR interactions. This projects uses the existing XR Rig from this toolkit. All objects that are interactable use the Grab Interactable.cs script.
 
+# Main Menu
 
+# Pause Menu
+
+# Lab

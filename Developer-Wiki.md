@@ -23,4 +23,4 @@ The pause menu was created by adding buttons to a panel within the PauseMenu und
 # Gaze Interaction
 **To be implemented**
 
-Research regarding displaying item descriptions within the game will be implemented through the gaze feature (See Gaze). Main source of information is gathered from [tomazsaraiva](https://github.com/tomazsaraiva/unity-gaze-interaction/releases/tag/v1.0.1).
+Research regarding displaying item descriptions within the game will be implemented through the gaze feature (See [Tools](https://github.com/reberaidan/VRLab/wiki/Tools)). Main source of information is gathered from [tomazsaraiva](https://github.com/tomazsaraiva/unity-gaze-interaction/releases/tag/v1.0.1).

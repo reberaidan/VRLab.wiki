@@ -1,1 +1,10 @@
 Below are the notes on the behind the development of VR Lab
+# Asset Packages
+The following section shows the asset packages that were used in this project:
+## [Chemistry Lab Items Pack](https://assetstore.unity.com/packages/3d/environments/chemistry-lab-items-pack-220212)
+This asset provided the project with the majority of the glassware, as well as providing a lab scene.
+
+## [XR Interaction Toolkit](https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@2.5/manual/index.html)
+The XR Interaction Toolkit provided the project with the basis of VR interactions. This projects uses the existing XR Rig from this toolkit. All objects that are interactable use the Grab Interactable.cs script.
+
+

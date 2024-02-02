@@ -13,6 +13,10 @@ The clipboard was gathered from the Unity Asset store and was created by cookiep
 # Main Menu
 
 # Pause Menu
+The pause menu was created by adding buttons to a panel under the XR rig's main camera section. The scripts it utilizes are: Disappear, PauseInteractions, and PressA.
+* Disappear activates upon the Lab being loaded in and hides the pause menu from view.
+* PauseInteractions manages the pressing of buttons and their outcomes.
+* PressA required the binding of the right controller's primary button in the XR input action references. It calls the Pause Menu up at the press of the 'A' button.
 
 # Lab
 

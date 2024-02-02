@@ -7,6 +7,9 @@ This asset provided the project with the majority of the glassware, as well as p
 ## [XR Interaction Toolkit](https://docs.unity3d.com/Packages/com.unity.xr.interaction.toolkit@2.5/manual/index.html)
 The XR Interaction Toolkit provided the project with the basis of VR interactions. This projects uses the existing XR Rig from this toolkit. All objects that are interactable use the Grab Interactable.cs script.
 
+## [Clipboard](https://assetstore.unity.com/packages/3d/props/clipboard-137662#description)
+The clipboard was gathered from the Unity Asset store and was created by cookiepopworks. This allows us to have a aesthetically pleasing clipboard without having to rebuild the wheel.
+
 # Main Menu
 
 # Pause Menu

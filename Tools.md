@@ -1,6 +1,6 @@
 Every scientist needs their tools! Listed below are the tools you can interact with within the game. 
 
-**To be implemented**: To see the descriptions of these objects in game, simply gaze at them for x seconds
+**To be implemented**: To see the descriptions of these objects in game, simply [gaze](https://github.com/reberaidan/VRLab/wiki/Developer-Wiki#gaze-interaction) at them for x seconds
 
 # Clipboard
 The Clipboard is a student's most important tool. The instructions for how to execute each experiment are located on your Clipboard. 

@@ -1,0 +1,2 @@
+# The Lab
+The lab is a relatively small, enclosed area populated with the materials necessary to complete the appropriate lab. These materials will vary but will always include a clipboard with a list of the tasks needed to be completed for the lab.

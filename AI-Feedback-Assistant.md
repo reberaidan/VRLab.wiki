@@ -1,0 +1,3 @@
+# AI Assistant
+## Why AI?
+When going through simulations it is very easy to get caught up in numbers and trying to achieve the best possible score. With AI, you don't have to worry about getting a specific score. Rather you get to have a custom feedback given back to you, as through you are being given on-the-job feedback. AI feedback recognizes a multitude of things that happen in the lab and will critique you on certain things, giving you advise for anything that can be improved, some tips for future labs, and a grade that it would give you for your performance.

@@ -34,5 +34,5 @@ The tutorial lab is a basis for users to come and see how the system will work. 
 
 Research regarding displaying item descriptions within the game will be implemented through the gaze feature (See [Tools](https://github.com/reberaidan/VRLab/wiki/Tools)). Main source of information is gathered from [tomazsaraiva](https://github.com/tomazsaraiva/unity-gaze-interaction/releases/tag/v1.0.1).
 
-#AI Assistant
+# AI Assistant
 The use of AI in this project is paramount to this project. The following documentation shows modifications made to the original code and steps through how it is used.

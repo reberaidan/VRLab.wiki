@@ -10,7 +10,13 @@ The XR Interaction Toolkit provided the project with the basis of VR interaction
 ## [Clipboard](https://assetstore.unity.com/packages/3d/props/clipboard-137662#description)
 The clipboard was gathered from the Unity Asset store and was created by cookiepopworks. This allows us to have a aesthetically pleasing clipboard without having to rebuild the wheel.
 
+## [OpenAI Unity](https://openupm.com/packages/com.openai.unity/)
+The OpenAI Unity package allows us to contact OpenAI API to get generated items, including text, speech, and imagery. Our AI assistant is built off of this package, with modifications made to the original code.
+
 # Main Menu
+The main menu is where the project starts. To go anywhere else, you will have to traverse through here.
+##Load
+The load button will show a variety of labs that are accessible to the user. When a lab is selected, the user will be transported to that lab.
 
 # Pause Menu
 The pause menu was created by adding buttons to a panel within the PauseMenu under PauseUI in the XR rig's main camera section. The scripts it utilizes are: Disappear, PauseInteractions, and PressA.
@@ -18,9 +24,15 @@ The pause menu was created by adding buttons to a panel within the PauseMenu und
 * PauseInteractions manages the pressing of buttons and their outcomes.
 * PressA required the binding of the right controller's primary button in the XR input action references. It calls the Pause Menu up at the press of the 'A' button.
 
+#Tutorial Lab
+The tutorial lab is a basis for users to come and see how the system will work. Any information that the user needs to know should be put into this room and explained to them, otherwise confusion may arise.
+
 # Lab
 
 # Gaze Interaction
 **To be implemented**
 
 Research regarding displaying item descriptions within the game will be implemented through the gaze feature (See [Tools](https://github.com/reberaidan/VRLab/wiki/Tools)). Main source of information is gathered from [tomazsaraiva](https://github.com/tomazsaraiva/unity-gaze-interaction/releases/tag/v1.0.1).
+
+#AI Assistant
+The use of AI in this project is paramount to this project. The following documentation shows modifications made to the original code and steps through how it is used.

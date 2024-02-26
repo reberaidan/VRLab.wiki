@@ -13,6 +13,7 @@ The clipboard was gathered from the Unity Asset store and was created by cookiep
 ## [OpenAI Unity](https://openupm.com/packages/com.openai.unity/)
 The OpenAI Unity package allows us to contact OpenAI API to get generated items, including text, speech, and imagery. Our AI assistant is built off of this package, with modifications made to the original code.
 
+
 # Main Menu
 The main menu is where the project starts. To go anywhere else, you will have to traverse through here.
 ##Load
@@ -36,3 +37,15 @@ Research regarding displaying item descriptions within the game will be implemen
 
 # AI Assistant
 The use of AI in this project is paramount to this project. The following documentation shows modifications made to the original code and steps through how it is used.
+
+## Sending and Receiving Response
+The following code how to call and receive AI responses. If a response is currently being processed or actively displaying, then you will not be able to submit another request until it is resolved. The conversation variable will add whatever input is passed into it. We then pass the conversation into a Chat Request with the API, provided that an appropriate API key is provided. The feedback will generate in the window as it is received from the API, rather than as a block of text. If speech generation is wanted, de-comment the GenerateSpeech function.
+
+![image](https://github.com/reberaidan/VRLab/assets/80844544/228b0de9-3fb6-46a8-a38c-605f763791d7)
+
+## Generating Feedback
+The following code shows off the basis of getting feedback to feed into the OpenAI API. Future iterations will grab random variables to not overload the AI, making it give a lengthy response. We want to keep feedback short and effective.
+
+![image](https://github.com/reberaidan/VRLab/assets/80844544/6d07e776-0a02-407d-8a12-595aa0e483db)
+
+

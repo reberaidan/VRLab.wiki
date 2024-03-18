@@ -4,4 +4,4 @@ When going through simulations it is very easy to get caught up in numbers and t
 ## How does it work?
 The AI tracks multiple aspects of the lab, including speed of completion, application of the instructions provided, and smaller details, like the amount of equipment dropped. Upon the completion of the lab, the AI will generate feedback based on what it has tracked and observed. This feedback will pop up in front of the user, allowing them a more personalized feedback.
 
-The AI is powered by OpenAI's ChatGPT 3.5 model.
+The AI is powered by OpenAI's ChatGPT 3.5 model. Due to the use of ChatGPT, this application needs to be connected to Wi-Fi for feedback to work.

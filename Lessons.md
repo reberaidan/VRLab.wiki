@@ -3,8 +3,8 @@
 Lessons in VR Lab will be conducted through Labs accessible via the 'Lesson Menu' found by pressing the 'Load' button in the main menu. 
 
 Lessons include:
-https://github.com/reberaidan/VRLab/wiki/Tutorial-Lab
-https://github.com/reberaidan/VRLab/wiki/Lab1
+[TutorialLab](https://github.com/reberaidan/VRLab/wiki/Tutorial-Lab)
+[Lab1](https://github.com/reberaidan/VRLab/wiki/Lab1)
 
 # Lab Space
 

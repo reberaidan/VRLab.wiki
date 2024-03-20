@@ -1,6 +1,10 @@
 # Labs
 
 Lessons in VR Lab will be conducted through Labs accessible via the 'Lesson Menu' found by pressing the 'Load' button in the main menu. 
+
+Lessons include:
+https://github.com/reberaidan/VRLab/wiki/Tutorial-Lab
+
 # Lab Space
 
 The lessons of the VR lab all share a similar lab space design. Objects and props are swapped out as needed but the basics remain the same. Namely, a room in which to work with tables/cupboards housing the equipment required for the lesson.

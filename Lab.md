@@ -1,6 +1,5 @@
-### The Lab ###
+### Lab Space ###
 
-The lab is where all labs take place! Whether you want to experiment with mixing chemicals in test tubes or learn how to properly handle lab equipment, it all happens right here! All equipment in the lab is interactable and capable of being used for whatever purposes you need them for.
+The lessons of the VR lab all share a similar lab space design. Objects and props are swapped out as needed but the basics remain the same. Namely, a room in which to work with tables/cupboards housing the equipment required for the lesson.
 
-![image](https://github.com/reberaidan/VRLab/assets/80844544/e3e79188-6bcb-44ad-af63-0e58f604f617)
-
+![image](https://github.com/reberaidan/VRLab/assets/39888296/d2673016-244e-4b26-908f-ce74a2e82230)

@@ -1,7 +1,7 @@
 # Accessing the Lab
 Lab 1 is accessible by first pressing the load button in the "Main menu" and then navigating to the "Lab 1" button under the "Lesson Menu".
 
-![image](https://github.com/reberaidan/VRLab/assets/39888296/705a1325-90d4-4d15-a202-235e548d9306)
+![image](https://github.com/reberaidan/VRLab/assets/39888296/392e6cdc-87ee-4d82-9aef-e577892ca960)
 
 # The Instructions
 

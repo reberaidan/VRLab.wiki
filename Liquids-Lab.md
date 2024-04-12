@@ -1,0 +1,1 @@
+The liquids lab is the first functional lab of VRLab. Within the lab, the user is tasked with experimenting with color mixing, creating whatever is instructed for them. WIP

@@ -6,7 +6,7 @@ Lessons include:
 
 [Tutorial Lab](https://github.com/reberaidan/VRLab/wiki/Tutorial-Lab)
 
-[Lab1](https://github.com/reberaidan/VRLab/wiki/Lab1)
+[Liquids Lab](https://github.com/reberaidan/VRLab/wiki/Liquids-Lab)
 
 # Lab Space
 

@@ -1,7 +1,7 @@
 # Accessing the Tutorial
 The tutorial lesson is accessible by first pressing the load button in the "Main menu" and then navigating to the "Tutorial Lab" button under the "Lesson Menu".
 
-![image](https://github.com/reberaidan/VRLab/assets/39888296/705a1325-90d4-4d15-a202-235e548d9306)
+![image](https://github.com/reberaidan/VRLab/assets/39888296/0bbf6849-21bf-4d5b-8dde-93fead7282a5)
 
 # The Instructions
 

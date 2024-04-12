@@ -10,6 +10,8 @@ Press 'help' to open the help menu: [Help Menu](https://github.com/reberaidan/VR
 
 ![Screenshot 2024-01-31 145837](https://github.com/reberaidan/VRLab/assets/39888296/d20c4f2a-c0ce-414c-8f9e-4dc08ac03e97)
 
+In the help menu you can find general tips and controls for the lab space.
+
 # Main Menu
 Press 'Main Menu' to exit the lab scene and return to the Main Menu scene.
 

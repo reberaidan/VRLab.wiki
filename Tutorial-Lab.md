@@ -7,7 +7,7 @@ The tutorial lesson is accessible by first pressing the load button in the "Main
 
 Selecting the tutorial opens a segment that briefly describes the tutorial's purpose and allows the player to return to the "Lesson Menu" if necessary.
 
-![image](https://github.com/reberaidan/VRLab/assets/39888296/5b2509ea-0fae-4d95-926f-e36f0bcd73c2)
+![image](https://github.com/reberaidan/VRLab/assets/39888296/83e27a98-fa4c-473c-acbb-f328999afa9c)
 
 # The Tutorial Process
 

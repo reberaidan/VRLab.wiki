@@ -13,6 +13,6 @@ Selecting the tutorial opens a segment that briefly describes the tutorial's pur
 
 The tutorial brings the player to a lab space populated by a few prefabs and a floating panel with introductions/instruction.
 
-![image](https://github.com/reberaidan/VRLab/assets/39888296/9965cb30-1d2a-4049-8a85-f10f6a04ee8a)
+![image](https://github.com/reberaidan/VRLab/assets/39888296/8f5a5194-6902-4850-a195-9ecf63a25907)
 
 The panel text can be navigated by the "Next" and "Back" buttons at the bottom (the 'Back' button is only accessible when not displaying the initial text). This text will explain the basics of operations in the lab and program as a whole. The "Pause Menu" can be accessed at any time to leave the tutorial lab. 

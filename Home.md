@@ -5,5 +5,6 @@ VRLab is an interactable lesson-making toolkit to be used by educators for the c
 ![image](https://github.com/reberaidan/VRLab/assets/39888296/c77fd8ad-fe91-4db8-95ca-89ea698a278a)
 
 ## Looking for the developer wiki?
+[Find it here!](https://github.com/reberaidan/VRLab/wiki/~Developer-Wiki)
 
 
